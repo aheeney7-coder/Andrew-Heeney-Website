@@ -1,186 +1,319 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.andrewheeneymedia.com/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/zSzsjD99nbk/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Nathan Carter — What's Up (Official Music Video)</video:title>
-      <video:description>Multicam official music video filmed and produced by Andrew Heeney.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/zSzsjD99nbk</video:player_loc>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/pj-wXmXHAZs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Stephen Wilson Jr Live in Dublin — Artist Tour Content</video:title>
-      <video:description>Artist tour content shot and delivered the same night by Andrew Heeney, Ireland's fastest turnaround videographer.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/pj-wXmXHAZs</video:player_loc>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://www.andrewheeneymedia.com/warewolf-poster.jpg</video:thumbnail_loc>
-      <video:title>Warewolf — Product Ad</video:title>
-      <video:description>Social-first product advertisement filmed and edited by Andrew Heeney.</video:description>
-      <video:content_loc>https://www.andrewheeneymedia.com/warewolf-ad.mp4</video:content_loc>
-    </video:video>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/projects.html</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/O_Sp5LAhckQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Larry Fleet Live in Dublin — Official Aftermovie</video:title>
-      <video:description>Official event aftermovie filmed and edited by Andrew Heeney.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/O_Sp5LAhckQ</video:player_loc>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/HZZT9PzgOm0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>The Camden Deluxe Dublin — FPV Promo Video</video:title>
-      <video:description>One-take FPV drone promo of The Camden Deluxe venue in Dublin.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/HZZT9PzgOm0</video:player_loc>
-    </video:video>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/nathan-carter-whats-up.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zSzsjD99nbk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Nathan Carter — What's Up</video:title>
+      <video:description>Nathan Carter's 'What's Up' — produced, edited and colour graded by Andrew Heeney, who also operated one of the cameras.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/zSzsjD99nbk</video:player_loc>
+      <video:duration>261</video:duration>
+      <video:publication_date>2026-06-24T09:05:37-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/stephen-wilson-jr-dublin.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pj-wXmXHAZs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Stephen Wilson Jr Live in Dublin</video:title>
+      <video:description>Artist tour content for Stephen Wilson Jr live in Dublin — shot and delivered the same night by Andrew Heeney, Ireland's fastest turnaround videographer.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pj-wXmXHAZs</video:player_loc>
+      <video:duration>85</video:duration>
+      <video:publication_date>2026-08-15T16:15:22-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/larry-fleet-aftermovie.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/O_Sp5LAhckQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Larry Fleet Live in Dublin — Aftermovie</video:title>
+      <video:description>Official aftermovie for Larry Fleet live in Dublin — event aftermovie production by Andrew Heeney, videographer for events across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/O_Sp5LAhckQ</video:player_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2025-10-26T06:30:29-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/camden-deluxe-fpv.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HZZT9PzgOm0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Camden Deluxe — FPV Promo</video:title>
+      <video:description>One-take FPV drone promo video of The Camden Deluxe, Dublin — FPV venue promos and drone videography by Andrew Heeney.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/HZZT9PzgOm0</video:player_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2025-10-26T06:26:46-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/warewolf-product-ad.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.andrewheeneymedia.com/warewolf-poster.jpg</video:thumbnail_loc>
+      <video:title>Warewolf — Product Ad</video:title>
+      <video:description>Social-first product advertisement for Warewolf — product ad video production by Andrew Heeney, Ireland.</video:description>
+      <video:content_loc>https://www.andrewheeneymedia.com/warewolf-ad.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-08-16T01:11:35+01:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/hyde-and-seek-reel.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.andrewheeneymedia.com/video-covers/hyde-and-seek.jpg</video:thumbnail_loc>
+      <video:title>This Is Hyde &amp; Seek</video:title>
+      <video:description>Brand social reel for Hyde &amp; Seek — social media content production by Andrew Heeney, Ireland's fastest turnaround.</video:description>
+      <video:content_loc>https://www.andrewheeneymedia.com/hyde-and-seek.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-08-16T01:11:35+01:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/sophia-scotty-mooney-wedding-film.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oZLYF2CEQiU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Sophia &amp; Scotty Mooney — Wedding Film</video:title>
+      <video:description>Cinematic wedding film for Sophia and Scotty Mooney by Andrew Heeney, wedding videographer, Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/oZLYF2CEQiU</video:player_loc>
+      <video:duration>2405</video:duration>
+      <video:publication_date>2026-08-16T17:05:18-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/carrigkeal-howth-property-film.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/teO3Ip5dc2E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Carrigkeal, 26 Carrickbrack Road, Howth</video:title>
+      <video:description>Real estate property film for Carrigkeal, 26 Carrickbrack Road, Howth, by Andrew Heeney — property videography for estate agents across Dublin and Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/teO3Ip5dc2E</video:player_loc>
+      <video:duration>266</video:duration>
+      <video:publication_date>2025-10-01T11:09:25-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/nathan-carter-belfast-feile.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/JIl0DBgH6S4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Nathan Carter Live in Belfast — Féile 2025</video:title>
+      <video:description>Nathan Carter live at Féile 2025, Belfast — live event videography by Andrew Heeney. Concert and festival coverage across Ireland with same-day delivery.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/JIl0DBgH6S4</video:player_loc>
+      <video:duration>106</video:duration>
+      <video:publication_date>2025-10-26T06:29:05-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/pillo-hotel-ashbourne-promo.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/aZtn9j14t58/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Pillo Hotel Ashbourne — 30-Second Promo</video:title>
+      <video:description>30-second hotel promo for The Pillo Hotel Ashbourne by Andrew Heeney — venue and hospitality video production, Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/aZtn9j14t58</video:player_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2025-10-26T06:24:30-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/mr-price-dundalk-store-opening.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/h7yAHs9KL9s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Mr Price Dundalk — New Store Opening — Same-Day Promo Video</video:title>
+      <video:description>Same-day promo video for the Mr Price Dundalk store opening by Andrew Heeney — retail and event video with same-day delivery across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/h7yAHs9KL9s</video:player_loc>
+      <video:duration>61</video:duration>
+      <video:publication_date>2026-08-21T05:42:11-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/gallens-bar-ballybofey-promo.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HabouCzab6Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Gallens Bar Ballybofey — Experience the Nightlife of Donegal</video:title>
+      <video:description>Nightlife promo video for Gallens Bar, Ballybofey, Donegal by Andrew Heeney — venue and hospitality video production across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/HabouCzab6Q</video:player_loc>
+      <video:duration>123</video:duration>
+      <video:publication_date>2026-08-22T09:08:35-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/mark-weir-lamborghini-revuelto.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/goBpFc-e-YI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ireland's Newest Lamborghini Revuelto + Loudest Porsche Exhaust in the World</video:title>
+      <video:description>Automotive YouTube content for creator Mark Weir, filmed and produced by Andrew Heeney — video production for YouTubers and content creators in Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/goBpFc-e-YI</video:player_loc>
+      <video:duration>1106</video:duration>
+      <video:publication_date>2024-10-29T13:15:40-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/gallens-bar-board-room-tour.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AS-T0ugXBoo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Board Room at Gallen's Bar — Cinematic Venue Tour</video:title>
+      <video:description>Cinematic vertical venue tour of The Board Room at Gallen's Bar, Ballybofey by Andrew Heeney — short-form social content for venues across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AS-T0ugXBoo</video:player_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-08-25T03:22:36-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/mariah-jamie-barrett-wedding-film.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZmQcNx9mS2Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Mariah &amp; Jamie Barrett's Wedding Film — Same-Day Wedding Edit</video:title>
+      <video:description>Same-day wedding edit for Mariah and Jamie Barrett by Andrew Heeney — cinematic wedding videography across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ZmQcNx9mS2Y</video:player_loc>
+      <video:duration>1237</video:duration>
+      <video:publication_date>2026-08-27T06:17:24-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/websites.html</loc>
-    <lastmod>2026-08-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/dixons-dublin-airport-warehouse-fpv.html</loc>
-    <lastmod>2026-09-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TcWTwK68T5Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Inside Dixon's New Dublin Airport Warehouse — Cinematic FPV Tour</video:title>
+      <video:description>Cinematic FPV drone tour of Dixon's new Dublin Airport warehouse by Andrew Heeney — corporate and industrial facility films across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/TcWTwK68T5Q</video:player_loc>
+      <video:duration>141</video:duration>
+      <video:publication_date>2026-09-11T07:52:24-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/groove-affair-copper-face-jacks.html</loc>
-    <lastmod>2026-09-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/uNaTPH6NVGc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Groove Affair at Copper Face Jacks — Nightclub Highlights</video:title>
+      <video:description>Nightclub highlights from Groove Affair at Copper Face Jacks, Dublin, filmed and edited by Andrew Heeney — same-night nightlife content for venues across Ireland.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/uNaTPH6NVGc</video:player_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-09-12T05:21:00-07:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.andrewheeneymedia.com/cooper-international-horse-transport.html</loc>
-    <lastmod>2026-09-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/PTA6mzwXL30/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Cooper International Horse Transport — Tattersalls Ireland</video:title>
-      <video:description>A promotional film for Cooper International Horse Transport, capturing the fleet departing Tattersalls Ireland with 40 yearlings bound for Milan.</video:description>
+      <video:description>A promotional film for Cooper International Horse Transport, capturing the fleet departing Tattersalls Ireland with 40 yearlings bound for Milan. Filmed and edited by Andrew Heeney.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/PTA6mzwXL30</video:player_loc>
+      <video:duration>212</video:duration>
+      <video:publication_date>2026-09-28T14:04:04-07:00</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://www.andrewheeneymedia.com/touring.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/alp.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/real-estate.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/ibiza-yachts.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/alan-clarke.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/insignia-nights.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/wiki-woo.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/taurus-productions.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/chi-kee-wun.html</loc><lastmod>2026-10-19</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/molloys-christmas-launch.html</loc><lastmod>2026-11-20</lastmod></url>
-<url><loc>https://www.andrewheeneymedia.com/boxing.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/pierce-oleary.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/photography.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://www.andrewheeneymedia.com/spaces-coastlines-escapes.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/the-town-leixlip-fpv.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/the-anvil.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/the-norseman.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/oakley-park.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/bumblebee-1000.html</loc></url>
-<url><loc>https://www.andrewheeneymedia.com/rhys-owens.html</loc></url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/touring.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/alp.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/real-estate.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/ibiza-yachts.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/alan-clarke.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/insignia-nights.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/wiki-woo.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/taurus-productions.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/chi-kee-wun.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/molloys-christmas-launch.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.andrewheeneymedia.com/video-covers/molloys-wine-fair-2026.webp</video:thumbnail_loc>
+      <video:title>Molloys Christmas Wine Fair 2026</video:title>
+      <video:description>Guests, wine tastings and live music from Molloys Christmas Wine Fair on 19 November 2026, captured in a 94-second vertical film.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/d48F_8LCWWQ</video:player_loc>
+      <video:duration>94</video:duration>
+      <video:publication_date>2026-11-20T14:17:24-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/boxing.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/pierce-oleary.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/photography.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/spaces-coastlines-escapes.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/the-town-leixlip-fpv.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/the-anvil.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/the-norseman.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/oakley-park.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/bumblebee-1000.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.andrewheeneymedia.com/rhys-owens.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
 </urlset>
